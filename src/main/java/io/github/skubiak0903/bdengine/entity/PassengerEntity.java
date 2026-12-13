@@ -1,6 +1,7 @@
 package io.github.skubiak0903.bdengine.entity;
 
 import java.util.Collections;
+import java.util.List;
 import java.util.Set;
 
 import org.joml.Quaternionf;
@@ -74,8 +75,8 @@ public class PassengerEntity extends BDBaseModelEntity {
 	}
 	
 	@Override
-	public Set<Entity> getPassengers() {
-		return Collections.emptySet();
+	public List<Entity> getPassengers() {
+		return List.of();
 	}
 	
 	
