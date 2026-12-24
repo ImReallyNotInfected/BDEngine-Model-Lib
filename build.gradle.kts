@@ -9,7 +9,7 @@ group = "com.github.Skubiak0903"
 version = "0.1.1" 
 
 dependencies {
-    implementation("net.minestom:minestom:2026.08.07-26.2")
+    implementation("net.minestom:minestom:2026.12.17a-26.4.1")
     
     implementation("org.slf4j:slf4j-api:2.0.17") // logger
     implementation("org.joml:joml:1.10.8") // quaternion math
